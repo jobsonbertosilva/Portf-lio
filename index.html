@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jobson Berto — Desenvolvedor full-stack</title>
+<meta name="description" content="Portfólio de Jobson Berto da Silva, desenvolvedor full-stack em formação. Projetos web com HTML, CSS, JavaScript e consumo de APIs.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#08070c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Inter+Tight:wght@400;500;600&family=Azeret+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#conteudo">pular para o conteúdo</a>
+<div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__brand" href="#top">
+      <span class="nav__brand-mark" aria-hidden="true"></span>
+      jb.dev
+    </a>
+
+    <nav class="nav__links" aria-label="Seções do portfólio">
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#ao-vivo">Ao vivo</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#formacao">Formação</a>
+    </nav>
+
+    <a class="pill pill--solid" href="#contato">
+      <span class="pill__avatar" aria-hidden="true"><img src="assets/foto-perfil.jpg" alt=""></span>
+      Falar comigo
+    </a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="glow glow--magenta" aria-hidden="true"></div>
+    <div class="glow glow--violet" aria-hidden="true"></div>
+    <div class="glow glow--ember" aria-hidden="true"></div>
+    <div class="hero__wash" aria-hidden="true"></div>
+
+    <div class="hero__stage">
+      <div class="hero__inner">
+        <div class="hero__left">
+          <p class="chip"><span class="chip__dot" aria-hidden="true"></span>Olá, eu sou o Jobson Berto</p>
+          <h1 class="hero__title">Desenvolvedor<br>Full-Stack</h1>
+
+          <div class="hero__statement">
+            <h2>Código que resolve problema de verdade.</h2>
+            <p>Estudo Análise e Desenvolvimento de Sistemas na Descomplica e construo interfaces web com HTML, CSS e JavaScript — conectando APIs de verdade para buscar dados em tempo real.</p>
+          </div>
+
+          <div class="hero__cta">
+            <a class="pill pill--solid" href="#projetos">Ver projetos</a>
+            <a class="pill" href="https://github.com/jobsonbertosilva" target="_blank" rel="noopener">
+              GitHub
+              <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5.5 3H13v7.5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <figure class="photo-card">
+      <img class="photo-card__img" src="assets/foto-perfil.jpg" alt="Retrato de Jobson Berto" width="460" height="460">
+      <figcaption>Jaboatão dos Guararapes, PE — Brasil</figcaption>
+    </figure>
+
+    <ul class="hero__stats">
+      <li><span>01</span> Front-end</li>
+      <li><span>02</span> Consumo de APIs</li>
+      <li><span>03</span> Back-end em curso</li>
+      <li><span>04</span> Deploy e Linux</li>
+    </ul>
+  </section>
+
+  <!-- ============ SOBRE ============ -->
+  <section class="section" id="sobre">
+    <div class="section__inner">
+      <div class="section__lead">
+        <p class="chip"><span class="chip__dot" aria-hidden="true"></span>Sobre mim</p>
+        <h2 class="section__title">Aprendo na prática,<br>um projeto por vez.</h2>
+      </div>
+      <div class="section__body">
+        <p>Tenho 29 anos e estudo <strong>Análise e Desenvolvimento de Sistemas pela Descomplica (UniAmérica)</strong>, com conclusão prevista para 2027. Meu trabalho é de desenvolvimento web: estrutura em HTML, design em CSS, lógica em JavaScript e integração com APIs externas.</p>
+        <p>Agora estou na trilha de back-end: <strong>Node.js, Express, EJS, autenticação com sessão e JWT, bancos de dados (MongoDB, MySQL e PostgreSQL)</strong> e deploy em servidor Linux com HTTPS. Este portfólio é o registro dessa jornada — e procuro <strong>estágio ou vaga júnior</strong> para continuar aprendendo com código em produção.</p>
+
+        <ul class="facts">
+          <li><span>idade</span>29 anos</li>
+          <li><span>formação</span>Tecnólogo em ADS — Descomplica</li>
+          <li><span>conclusão</span>prevista para 2027</li>
+          <li><span>em estudo</span>Node, Express, MongoDB, MySQL e deploy Linux</li>
+          <li><span>procurando</span>estágio ou vaga júnior</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJETOS ============ -->
+  <section class="section" id="projetos">
+    <div class="section__inner">
+      <div class="section__lead">
+        <p class="chip"><span class="chip__dot" aria-hidden="true"></span>Projetos</p>
+        <h2 class="section__title">O que já está<br>no ar.</h2>
+      </div>
+      <div class="section__body">
+        <p class="section__intro">Três projetos publicados no GitHub Pages, escritos do zero em HTML, CSS e JavaScript — com validação de dados, consumo de API, leitura visual e armazenamento local. O quarto está em construção e é onde entro no back-end.</p>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__visual">
+              <svg viewBox="0 0 320 210" aria-hidden="true">
+                <g class="sc-node"><rect x="18" y="62" width="84" height="62" rx="14"/><text x="60" y="90" class="sc-code">BRL</text><text x="60" y="114" class="sc-val">R$</text></g>
+                <g class="sc-node"><rect x="218" y="62" width="84" height="62" rx="14"/><text x="260" y="90" class="sc-code">USD</text><text x="260" y="114" class="sc-val">$</text></g>
+                <g class="sc-flow"><path class="sc-arrow" d="M104 93h108"/><path class="sc-arrow-head" d="M204 86l10 7-10 7"/></g>
+                <g class="sc-api"><path class="sc-dash" d="M158 124v22"/><rect x="104" y="146" width="108" height="34" rx="10"/><text x="158" y="168" class="sc-label">api · json</text></g>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__index">01 — Conversor de Moedas</p>
+              <p>Converte valores entre moedas em tempo real consumindo uma API pública de cotações: escolhe a moeda de origem, a de destino e o valor, e o resultado chega atualizado com a taxa do momento.</p>
+              <ul class="chip-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Fetch API</li></ul>
+              <div class="card__links">
+                <a class="pill pill--solid" href="https://jobsonbertosilva.github.io/conversor-de-moedas/" target="_blank" rel="noopener">Ver demo</a>
+                <a class="pill" href="https://github.com/jobsonbertosilva/conversor-de-moedas" target="_blank" rel="noopener">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__visual">
+              <svg viewBox="0 0 320 210" aria-hidden="true">
+                <g class="sc-gauge">
+                  <path class="sc-arc sc-arc--1" d="M46 156a114 114 0 0 1 46-89"/>
+                  <path class="sc-arc sc-arc--2" d="M96 62a114 114 0 0 1 62-22"/>
+                  <path class="sc-arc sc-arc--3" d="M162 38a114 114 0 0 1 60 22"/>
+                  <path class="sc-arc sc-arc--4" d="M226 62a114 114 0 0 1 46 89"/>
+                </g>
+                <g class="sc-needle"><path d="M160 156 206 96"/><circle cx="160" cy="156" r="6"/></g>
+                <g class="sc-ticks"><text x="46" y="182">18,5</text><text x="126" y="182">25</text><text x="188" y="182">30</text><text x="246" y="182">40</text></g>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__index">02 — Calculadora de IMC</p>
+              <p>Você informa peso e altura e recebe o índice de massa corporal com a classificação da OMS, desenhado em medidor e com validação dos campos antes do cálculo.</p>
+              <ul class="chip-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Validação</li></ul>
+              <div class="card__links">
+                <a class="pill pill--solid" href="https://jobsonbertosilva.github.io/calculadora-IMC/" target="_blank" rel="noopener">Ver demo</a>
+                <a class="pill" href="https://github.com/jobsonbertosilva/calculadora-IMC" target="_blank" rel="noopener">Código</a>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="card">
+            <div class="card__visual">
+              <svg viewBox="0 0 320 210" aria-hidden="true">
+                <path class="sc-baseline" d="M24 182h272"/>
+                <g class="sc-bars">
+                  <rect x="42" y="98" width="42" height="84" rx="9" fill="#ff2e88"/>
+                  <rect x="102" y="62" width="42" height="120" rx="9" fill="#7b3ff2"/>
+                  <rect x="162" y="118" width="42" height="64" rx="9" fill="#ff7a45"/>
+                  <rect x="222" y="42" width="42" height="140" rx="9" fill="#22c55e"/>
+                </g>
+                <text x="63" y="200" class="sc-ticks-text">ali</text>
+                <text x="123" y="200" class="sc-ticks-text">transp</text>
+                <text x="183" y="200" class="sc-ticks-text">lazer</text>
+                <text x="243" y="200" class="sc-ticks-text">outros</text>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__index">03 — Dashboard de Gastos</p>
+              <p>Registre despesas por categoria e acompanhe o total do mês em gráfico de barras gerado na hora. Os dados ficam salvos no navegador (localStorage), com filtro, remoção e validação de campos.</p>
+              <ul class="chip-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>localStorage</li><li>Intl.NumberFormat</li></ul>
+              <div class="card__links">
+                <a class="pill pill--solid" href="https://jobsonbertosilva.github.io/dashboard-gastos/" target="_blank" rel="noopener">Ver demo</a>
+                <a class="pill" href="https://github.com/jobsonbertosilva/dashboard-gastos" target="_blank" rel="noopener">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--wip">
+            <div class="card__visual">
+              <svg viewBox="0 0 320 210" aria-hidden="true">
+                <g class="sc-node"><rect x="14" y="78" width="74" height="54" rx="12"/><text x="51" y="100" class="sc-code">app</text><text x="51" y="121" class="sc-val">web</text></g>
+                <g class="sc-flow"><path class="sc-arrow" d="M94 105h40"/><path class="sc-arrow-head" d="M126 98l10 7-10 7"/></g>
+                <g class="sc-node"><rect x="140" y="62" width="84" height="62" rx="14"/><text x="182" y="90" class="sc-code">api</text><text x="182" y="114" class="sc-val">rest</text></g>
+                <g class="sc-flow"><path class="sc-arrow" d="M230 93h28"/><path class="sc-arrow-head" d="M250 86l10 7-10 7"/></g>
+                <g class="sc-db"><ellipse cx="278" cy="80" rx="20" ry="8"/><path d="M258 80v40a20 8 0 0 0 40 0V80"/></g>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__index">04 — Em construção</p>
+              <p>API de tarefas em Node.js + Express: autenticação com sessão e com JWT, banco de dados NoSQL com Mongoose e deploy em Ubuntu Server com SSH e TLS. O objetivo é fechar o ciclo do back-end com código próprio.</p>
+              <ul class="chip-list chip-list--ghost"><li>Node.js</li><li>Express</li><li>EJS</li><li>Sessão</li><li>JWT</li><li>Mongoose</li><li>Ubuntu</li></ul>
+              <div class="card__links">
+                <span class="card__status">em desenvolvimento</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AO VIVO ============ -->
+  <section class="section section--live" id="ao-vivo">
+    <div class="section__inner">
+      <div class="section__lead">
+        <p class="chip chip--live"><span class="chip__dot" aria-hidden="true"></span>Ao vivo</p>
+        <h2 class="section__title">Consumo de APIs<br>de verdade.</h2>
+      </div>
+      <div class="section__body">
+        <p class="section__intro">Este é o mesmo mecanismo do meu Conversor de Moedas rodando agora no seu navegador — requisição real, sem chave de acesso, com tratamento de erro.</p>
+
+        <div class="live-card">
+          <div class="live-card__head">
+            <p class="live-card__title">Cotação em tempo real</p>
+            <p class="status" id="conv-status"><span class="status__dot" aria-hidden="true"></span><span id="conv-status-text">consultando api</span></p>
+          </div>
+
+          <form class="conv" id="conv-form" novalidate>
+            <div class="conv__row">
+              <label class="conv__field conv__field--amount">
+                <span class="conv__label">valor</span>
+                <input type="number" id="conv-amount" value="100" min="0" step="0.01" inputmode="decimal">
+              </label>
+              <label class="conv__field">
+                <span class="conv__label">de</span>
+                <select id="conv-from"></select>
+              </label>
+              <label class="conv__field">
+                <span class="conv__label">para</span>
+                <select id="conv-to"></select>
+              </label>
+            </div>
+            <button class="pill pill--solid conv__submit" type="submit">Converter</button>
+          </form>
+
+          <div class="conv__out" aria-live="polite">
+            <p class="conv__value" id="conv-value">—</p>
+            <p class="conv__rate" id="conv-rate">aguardando a primeira cotação</p>
+          </div>
+
+          <p class="live-card__foot">fonte: <a href="https://www.open.er-api.com/" target="_blank" rel="noopener">open.er-api.com</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HABILIDADES ============ -->
+  <section class="section section--skills" id="habilidades">
+    <div class="section__inner">
+      <div class="section__lead">
+        <p class="chip"><span class="chip__dot" aria-hidden="true"></span>Habilidades</p>
+        <h2 class="section__title">O que eu já uso.<br>O que estou<br>construindo.</h2>
+      </div>
+      <div class="section__body">
+        <p class="section__intro">Front-end no dia a dia e uma trilha full-stack em andamento: back-end, bancos de dados, infraestrutura e boas práticas de engenharia.</p>
+
+        <div class="skills">
+          <div class="skill-group">
+            <h3 class="skill-group__title">Front-end</h3>
+            <ul class="chip-list chip-list--lg">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Flexbox</li><li>Grid</li><li>Responsividade</li><li>Fetch API</li><li>JSON</li>
+            </ul>
+            <p class="skill-group__note">uso diário</p>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group__title">Ferramentas</h3>
+            <ul class="chip-list chip-list--lg">
+              <li>Git</li><li>GitHub</li><li>GitHub Pages</li><li>DevTools</li><li>Postman</li>
+            </ul>
+            <p class="skill-group__note">uso diário</p>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group__title">Front-end em estudo</h3>
+            <ul class="chip-list chip-list--lg chip-list--ghost">
+              <li>TypeScript</li><li>React</li><li>Hooks</li><li>Redux</li><li>Redux Saga</li><li>Webpack</li><li>Babel</li>
+            </ul>
+            <p class="skill-group__note">em estudo</p>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group__title">Back-end</h3>
+            <ul class="chip-list chip-list--lg chip-list--ghost">
+              <li>Node.js</li><li>Express</li><li>EJS</li><li>Sessão</li><li>JWT</li><li>API REST</li><li>NestJS</li><li>Strapi</li>
+            </ul>
+            <p class="skill-group__note">em estudo</p>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group__title">Bancos de dados</h3>
+            <ul class="chip-list chip-list--lg chip-list--ghost">
+              <li>MongoDB</li><li>Mongoose</li><li>MySQL</li><li>MariaDB</li><li>Sequelize</li><li>PostgreSQL</li>
+            </ul>
+            <p class="skill-group__note">em estudo</p>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group__title">Infraestrutura e deploy</h3>
+            <ul class="chip-list chip-list--lg chip-list--ghost">
+              <li>Ubuntu Server</li><li>Deploy</li><li>SSH</li><li>TLS / HTTPS</li>
+            </ul>
+            <p class="skill-group__note">em estudo</p>
+          </div>
+
+          <div class="skill-group skill-group--wide">
+            <h3 class="skill-group__title">Engenharia e boas práticas</h3>
+            <ul class="chip-list chip-list--lg chip-list--ghost">
+              <li>Programação OO</li><li>S.O.L.I.D</li><li>Jest</li><li>Regex</li><li>Design Patterns (GoF)</li>
+            </ul>
+            <p class="skill-group__note">em estudo</p>
+          </div>
+        </div>
+
+        <div class="tracks">
+          <div class="tracks__head">
+            <h3 class="tracks__title">Trilha em andamento</h3>
+            <span class="tracks__badge">estudando agora</span>
+          </div>
+          <ol class="tracks__list">
+            <li>
+              <span class="tracks__tag">front-end</span>
+              <p>TypeScript — superset do JavaScript com tipagem estática, usado no front-end e no back-end —, React com Hooks, Redux com Redux Saga, Webpack e Babel.</p>
+            </li>
+            <li>
+              <span class="tracks__tag">back-end</span>
+              <p>Projetos com Node.js, Express e EJS; sistema de login com sessão e sistema de login com JWT, do front-end ao back-end; criação de API REST com Node + Express + Sequelize.</p>
+            </li>
+            <li>
+              <span class="tracks__tag">dados</span>
+              <p>NoSQL com Mongoose (MongoDB) e SQL com Sequelize (MySQL e MariaDB), além de PostgreSQL no ecossistema NestJS + Strapi.</p>
+            </li>
+            <li>
+              <span class="tracks__tag">infra</span>
+              <p>Configuração de um servidor Linux para deploy (Ubuntu Server) e ajustes de segurança do servidor com SSH e TLS para servir o site em HTTPS.</p>
+            </li>
+            <li>
+              <span class="tracks__tag">base</span>
+              <p>Princípios da programação orientada a objetos, princípios S.O.L.I.D, testes automatizados com Jest, expressões regulares e padrões de projeto GoF (design patterns).</p>
+            </li>
+            <li>
+              <span class="tracks__tag">frameworks</span>
+              <p>NestJS + Strapi + PostgreSQL, trabalhando com as quatro formas de renderização: CSR, SSR, SSG e ISR.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FORMAÇÃO ============ -->
+  <section class="section" id="formacao">
+    <div class="section__inner">
+      <div class="section__lead">
+        <p class="chip"><span class="chip__dot" aria-hidden="true"></span>Formação</p>
+        <h2 class="section__title">Minha<br>trajetória.</h2>
+      </div>
+      <div class="section__body">
+        <ol class="timeline">
+          <li class="timeline__item">
+            <span class="timeline__year">2025</span>
+            <div>
+              <h3>Análise e Desenvolvimento de Sistemas</h3>
+              <p>Descomplica (UniAmérica) — tecnólogo com foco em desenvolvimento web, banco de dados e fundamentos de programação.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__year">2026</span>
+            <div>
+              <h3>Projetos publicados</h3>
+              <p>Conversor de moedas e calculadora de IMC no ar, com JavaScript, consumo de APIs e código versionado no GitHub.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__year">2026</span>
+            <div>
+              <h3>Trilha full-stack</h3>
+              <p>Node.js, Express e EJS do lado do servidor; autenticação com sessão e JWT; MongoDB com Mongoose e MySQL/MariaDB com Sequelize; React com Hooks, Redux e Redux Saga no front-end; Ubuntu Server com deploy em HTTPS.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__year">2027</span>
+            <div>
+              <h3>Conclusão do curso</h3>
+              <p>Previsão de conclusão do tecnólogo e entrada no mercado como pessoa desenvolvedora júnior — com front-end sólido, back-end em prática e noção de infraestrutura.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTATO ============ -->
+  <section class="section section--contact" id="contato">
+    <div class="section__inner">
+      <div class="section__lead">
+        <p class="chip"><span class="chip__dot" aria-hidden="true"></span>Contato</p>
+        <h2 class="section__title">Vamos construir<br>alguma coisa.</h2>
+      </div>
+      <div class="section__body">
+        <p class="section__intro">Procuro estágio ou vaga júnior em desenvolvimento web. Me chama por e-mail, LinkedIn ou GitHub — respondo rápido.</p>
+
+        <div class="contact">
+          <div class="contact__mail">
+            <p class="contact__label">e-mail</p>
+            <p class="contact__address">jobsonbertosilva@gmail.com</p>
+            <button class="pill pill--solid" type="button" id="copy-mail" data-mail="jobsonbertosilva@gmail.com">
+              <span id="copy-mail-text">Copiar e-mail</span>
+            </button>
+          </div>
+          <div class="contact__links">
+            <a class="pill" href="https://www.linkedin.com/in/jobson-berto/" target="_blank" rel="noopener">
+              LinkedIn
+              <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5.5 3H13v7.5"/></svg>
+            </a>
+            <a class="pill" href="https://github.com/jobsonbertosilva" target="_blank" rel="noopener">
+              GitHub
+              <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5.5 3H13v7.5"/></svg>
+            </a>
+            <a class="pill" href="https://github.com/jobsonbertosilva?tab=repositories" target="_blank" rel="noopener">
+              Repositórios
+              <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5.5 3H13v7.5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <p>© 2026 Jobson Berto — HTML, CSS e JavaScript</p>
+    <a class="pill pill--tiny" href="#top">
+      Voltar ao topo
+      <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 3 3 13M3 5.5V13h7.5"/></svg>
+    </a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
